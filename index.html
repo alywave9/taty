@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>alywave</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:url(fon.jpg) center/cover;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+header .content{
+background:rgba(0,0,0,.65);
+padding:40px;
+border-radius:15px;
+}
+
+header h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+header p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#ADD8E6;
+color:black;
+text-decoration:none;
+border-radius:30px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#4DB8FF
+}
+
+section{
+padding:70px 10%;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+font-size:40px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:15px;
+transition:.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1c1c1c;
+padding:30px;
+border-radius:15px;
+text-align:center;
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.contacts{
+text-align:center;
+font-size:20px;
+}
+
+footer{
+background:#000;
+padding:20px;
+text-align:center;
+color:#888;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:40px;
+}
+
+header p{
+font-size:18px;
+}
+
+h2{
+font-size:30px;
+}
+
+.gallery img{
+height:250px;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<header>
+
+<div class="content">
+<h1>ALYWAVE</h1>
+
+<p> татуировки • индивидуальные эскизы • атмосфера</p>
+
+<a href="#contacts" class="btn">Запись</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2>Работы</h2>
+
+<div class="gallery">
+
+<img src="esk1.jpg">
+
+<img src="esk2.jpg">
+
+<img src="esk3.jpg">
+
+<img src="esk4.jpg">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Услуги</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Татуировки</h3>
+<p>любой стиль: реализм, минимализм, графика, олдскул.</p>
+</div>
+
+<div class="card">
+<h3>Разработка эскиза</h3>
+<p>создается уникальный рисунок специально для вас.</p>
+</div>
+
+<div class="card">
+<h3>Перекрытие старых тату</h3>
+<p>исправлю или полностью обновим старую работу.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contacts">
+
+<h2>Контакты</h2>
+
+<div class="contacts">
+
+<p> город: Нижний Новгород</p>
+
+<p> телефон: +79503767275</p>
+
+<p> тгк: alywave </p>
+
+<p>Inst: @alywavestudio</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 alywave. Все права защищены.
+
+</footer>
+
+</body>
+</html>
